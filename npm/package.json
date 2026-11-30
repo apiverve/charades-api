@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/charades",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Charades Generator provides random words from curated categories perfect for playing the classic charades acting game.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
